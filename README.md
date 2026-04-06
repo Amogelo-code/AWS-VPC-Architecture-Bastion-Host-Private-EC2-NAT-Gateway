@@ -1,6 +1,8 @@
 # AWS-VPC-Architecture-Bastion-Host-Private-EC2-NAT-Gateway
 This project demonstrates a secure AWS VPC architecture using public and private subnets, a bastion host for controlled SSH access, and a NAT Gateway for outbound internet access from private resources.  The goal was to understand VPC networking, security groups, route tables, and secure access patterns in AWS.
 
+<img width="569" height="445" alt="AWS VPC Architecture" src="https://github.com/user-attachments/assets/861e36ba-97cc-47f2-9f38-49d615189e0c" />
+
 ## Architecture Breakdown
 
 - VPC with public and private subnets across availability zones
